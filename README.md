@@ -12,14 +12,22 @@ The system applies several image preprocessing techniques before classification,
 
 ## Dataset
 
-The dataset contains **1609 CT scan images** across two classes:
+**Source:** [CT Kidney Dataset: Normal, Cyst, Tumor and Stone](https://www.kaggle.com/datasets/nazmul0087/ct-kidney-dataset-normal-cyst-tumor-and-stone) — Kaggle (by Nazmul)
+
+This project uses the **Kidney Stone** and **Normal** subsets, containing **1609 CT scan images**:
+
 | Class | Count |
 |---|---|
 | Kidney Stone | 781 |
 | Normal | 828 |
 
 > The dataset is not included in this repository due to its size (614 MB).  
-> Download it from Kaggle and place it as `CT_SCAN/Kidney_stone/` and `CT_SCAN/Normal/`.
+> Download it from the Kaggle link above and place it as:
+> ```
+> CT_SCAN/
+> ├── Kidney_stone/
+> └── Normal/
+> ```
 
 ## Preprocessing Pipeline
 
@@ -55,15 +63,6 @@ Key dependencies: `tensorflow`, `opencv-python`, `scikit-learn`, `scikit-image`,
 ### Run the full notebook (training + evaluation)
 ```bash
 jupyter notebook Kidneystone.ipynb
-```
-
-Update the dataset path in the `Get_data(...)` cell:
-```python
-# Change this:
-Get_data("C:/Users/prajwal mr/Downloads/archive/CT_SCAN", ...)
-
-# To this:
-Get_data("./CT_SCAN", ...)
 ```
 
 ### Run predictions using the pre-trained model
