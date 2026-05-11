@@ -1,6 +1,9 @@
 # Dataset - too large for GitHub (614 MB)
 CT_SCAN/
 
+# Virtual environment
+.venv/
+
 # macOS
 .DS_Store
 .AppleDouble
